@@ -589,13 +589,3 @@ simple_workflow
 
 > AI-Interview 是一个基于 RAG 与 Agent 的智能模拟面试系统。我围绕求职面试场景，设计了从简历解析、岗位匹配、RAG 出题、AI 评分到面试报告生成的完整链路。项目后端使用 FastAPI 和 Pydantic 构建接口与数据校验，使用 SQLite 保存岗位匹配、面试会话、题目、回答和报告等业务数据。RAG 部分使用 Chroma 做面试题库向量检索，并加入 Query Rewrite、重排序、Hit@K、MRR 和 Redis 缓存，提升检索稳定性和复用效率。Agent 部分通过 Tool Registry、Tool Executor、Function Calling 和 ReAct，把简历解析、岗位匹配和生成面试题等能力封装为可调用工具。复杂流程使用 LangGraph 实现条件路由、失败重试、Fallback 降级、AI 回答评分和面试报告生成。项目目前拥有 93 项自动化测试，并提供真实 HTTP 冒烟测试和项目包装检查脚本。
 
-## 下一步计划
-
-Week 8 将继续进入项目包装和求职冲刺：
-
-- Docker Compose 一键启动。
-- 完善 `.env.example`。
-- 补充项目架构图和 Swagger 截图。
-- 整理 GitHub README。
-- 编写简历项目经历与个人优势。
-- 练习 AI Agent 项目面试表达。
